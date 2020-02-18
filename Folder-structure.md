@@ -18,6 +18,10 @@ Ideally based on feature/routes. And grouping further nested and gradually to be
 ├── src
 │   ├── __MOCKS__                [mock heaven]
 │   │   └── mock_data.js
+│   ├── api                      [Api related config]
+│   │   ├── client.ts
+│   │   ├── dataProvider.ts
+│   │   ├── generatedTypes       [Generated types from backend Graphql by Apollo Codegen]
 │   ├── assets
 │   │   └── styles               [usually base css (normalize css, configurations, only generic/reusable)]
 │   ├── common                   [Things can be reused frequently inside the app]
